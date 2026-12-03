@@ -10,7 +10,7 @@ Right now the card has a border, some ground at the bottom, and one line of gree
 2. Press **Command-R**, or click the triangle-shaped **Run** button.
 3. The card prints in the console at the bottom of the Xcode window. If the bottom of the window is empty, choose **View > Debug Area > Show Debug Area**.
 
-To read the code, click **main.swift** in the list of files on the left. It is inside the **RetroCard** folder. The whole program is in that one file. Read it from top to bottom.
+To read the code, click **main** in the list of files on the left. It is inside the **RetroCard** folder. The whole program is in that one file. Read it from top to bottom.
 
 ## How the card is made
 
